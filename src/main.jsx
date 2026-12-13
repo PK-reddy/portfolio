@@ -85,7 +85,7 @@ function Header() {
           );
         })}
       </nav>
-      <a className="btn small" href="./Resume.pdf" download>
+      <a className="btn small" href="https://drive.google.com/file/d/1CD8xts-djms5e9CAPHI8ur2acQdXJVsX/view?usp=sharing" download>
         Download CV <Download />
       </a>
     </header>
