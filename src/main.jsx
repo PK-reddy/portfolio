@@ -232,7 +232,7 @@ function About({ role }) {
             <summary>Learning roadmap</summary>
             {roles.map(([role, , goal]) => (
               <p key={role}>
-                <b>{role}</b> — {goal}
+                <b>{role}</b> - {goal}
               </p>
             ))}
           </details>
